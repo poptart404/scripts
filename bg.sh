@@ -32,7 +32,7 @@ echo "
 "
 }
 
-# Set new wallpaper path
+# Set new wallpaper path (always set as fill)
 set_new()
 {
 local new=$OPTARG
